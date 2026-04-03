@@ -1,0 +1,627 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\statisticsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\statisticsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\statisticsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\statisticsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\transactionsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\transactionsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\categoriesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\categoriesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\transactionsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\transactionsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\categoriesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\categoriesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\viewmodels\\transactionsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\viewmodels\\transactionsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\viewmodels\\categoriesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\viewmodels\\categoriesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\models\\apiresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\models\\apiresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\converters\\booltostringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\converters\\booltostringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\converters\\datetimetostringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\converters\\datetimetostringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\addtransactionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\addtransactionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\views\\addtransactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\views\\addtransactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\converters\\nulltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\converters\\nulltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\converters\\transactiontypetocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\converters\\transactiontypetocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\converters\\typetocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\converters\\typetocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|c:\\users\\karin\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\finuchetclient\\finuchetclient\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A534C16-E320-41E9-9779-DF5D0729989F}|FinUchetClient\\FinUchetClient.csproj|solutionrelative:finuchetclient\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAO0UAAAAAAAAAAAkwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-01T15:32:00.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransactionsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\TransactionsView.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\TransactionsView.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\TransactionsView.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\Views\\TransactionsView.xaml.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAYwJQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:13:26.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransactionsView.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\TransactionsView.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\TransactionsView.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\TransactionsView.xaml",
+              "RelativeToolTip": "FinUchetClient\\Views\\TransactionsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T15:12:28.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatisticsView.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\StatisticsView.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\StatisticsView.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\StatisticsView.xaml",
+              "RelativeToolTip": "FinUchetClient\\Views\\StatisticsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T15:13:01.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StatisticsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\StatisticsView.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\StatisticsView.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\StatisticsView.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\Views\\StatisticsView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:13:44.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriesView.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\CategoriesView.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\CategoriesView.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\CategoriesView.xaml",
+              "RelativeToolTip": "FinUchetClient\\Views\\CategoriesView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T15:12:47.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\App.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\App.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\App.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwGIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:28:58.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Services\\ApiService.cs",
+              "RelativeToolTip": "FinUchetClient\\Services\\ApiService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAjwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:57:31.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAYwEoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:03:27.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriesView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\CategoriesView.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\CategoriesView.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\CategoriesView.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\Views\\CategoriesView.xaml.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:13:35.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAqwEQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:50:46.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "FinUchetClient\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T13:50:46.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "FinUchetClient\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T14:00:24.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TransactionsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\TransactionsViewModel.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\ViewModels\\TransactionsViewModel.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\TransactionsViewModel.cs",
+              "RelativeToolTip": "FinUchetClient\\ViewModels\\TransactionsViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:22:38.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\App.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\App.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\App.xaml",
+              "RelativeToolTip": "FinUchetClient\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T14:04:39.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\Views\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAIBJwGIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:38:00.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "FinUchetClient\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:23:18.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoriesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\CategoriesViewModel.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\ViewModels\\CategoriesViewModel.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\CategoriesViewModel.cs",
+              "RelativeToolTip": "FinUchetClient\\ViewModels\\CategoriesViewModel.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAwwLEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:22:50.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StatisticsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\ViewModels\\StatisticsViewModel.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeToolTip": "FinUchetClient\\ViewModels\\StatisticsViewModel.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAwAkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:23:01.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "FinUchetClient\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:59:30.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "FinUchetClient\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:58:58.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\User.cs",
+              "RelativeToolTip": "FinUchetClient\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:59:03.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\Transaction.cs",
+              "RelativeToolTip": "FinUchetClient\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:58:15.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\Category.cs",
+              "RelativeToolTip": "FinUchetClient\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:59:09.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApiResponses.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\ApiResponses.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Models\\ApiResponses.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Models\\ApiResponses.cs",
+              "RelativeToolTip": "FinUchetClient\\Models\\ApiResponses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:22:20.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BoolToStringConverter.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\BoolToStringConverter.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Converters\\BoolToStringConverter.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\BoolToStringConverter.cs",
+              "RelativeToolTip": "FinUchetClient\\Converters\\BoolToStringConverter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:42:41.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DateTimeToStringConverter.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\DateTimeToStringConverter.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Converters\\DateTimeToStringConverter.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\DateTimeToStringConverter.cs",
+              "RelativeToolTip": "FinUchetClient\\Converters\\DateTimeToStringConverter.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:30:30.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\RegisterWindow.xaml",
+              "RelativeToolTip": "FinUchetClient\\Views\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T14:24:11.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddTransactionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\AddTransactionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\AddTransactionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\AddTransactionWindow.xaml.cs",
+              "RelativeToolTip": "FinUchetClient\\Views\\AddTransactionWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:45:25.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AddTransactionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\AddTransactionWindow.xaml",
+              "RelativeDocumentMoniker": "FinUchetClient\\Views\\AddTransactionWindow.xaml",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Views\\AddTransactionWindow.xaml",
+              "RelativeToolTip": "FinUchetClient\\Views\\AddTransactionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T14:44:43.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NullToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\NullToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Converters\\NullToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\NullToVisibilityConverter.cs",
+              "RelativeToolTip": "FinUchetClient\\Converters\\NullToVisibilityConverter.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:29:59.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TransactionTypeToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\TransactionTypeToColorConverter.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Converters\\TransactionTypeToColorConverter.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\TransactionTypeToColorConverter.cs",
+              "RelativeToolTip": "FinUchetClient\\Converters\\TransactionTypeToColorConverter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:43:56.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TypeToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\TypeToColorConverter.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Converters\\TypeToColorConverter.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Converters\\TypeToColorConverter.cs",
+              "RelativeToolTip": "FinUchetClient\\Converters\\TypeToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:43:06.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Services\\AuthService.cs",
+              "RelativeToolTip": "FinUchetClient\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:24:22.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DialogService.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Services\\DialogService.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\Services\\DialogService.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\Services\\DialogService.cs",
+              "RelativeToolTip": "FinUchetClient\\Services\\DialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:24:31.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "FinUchetClient\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\karin\\OneDrive\\Desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\FinUchetClient\\FinUchetClient\\AssemblyInfo.cs",
+              "RelativeToolTip": "FinUchetClient\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:28:45.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

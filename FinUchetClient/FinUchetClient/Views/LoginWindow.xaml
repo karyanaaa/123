@@ -1,0 +1,78 @@
+﻿<Window x:Class="FinUchetClient.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ФинУчет - Вход"
+        Width="400" Height="450"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent">
+
+    <Border CornerRadius="10" Background="White" Padding="20">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="15" Opacity="0.3"/>
+        </Border.Effect>
+
+        <StackPanel VerticalAlignment="Center">
+            <!-- Заголовок -->
+            <TextBlock Text="ФинУчет" 
+                       FontSize="28" 
+                       FontWeight="Bold" 
+                       Foreground="#2196F3"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,30"/>
+
+            <!-- Поле логина -->
+            <TextBlock Text="Имя пользователя" 
+                       Margin="0,0,0,5" 
+                       Foreground="#666"/>
+            <TextBox x:Name="UsernameTextBox" 
+                     Height="40"
+                     FontSize="14"
+                     Padding="10,0"
+                     BorderBrush="#E0E0E0"
+                     BorderThickness="1"
+                     Margin="0,0,0,15"
+                     TextChanged="UsernameTextBox_TextChanged"/>
+
+            <!-- Поле пароля -->
+            <TextBlock Text="Пароль" 
+                       Margin="0,0,0,5" 
+                       Foreground="#666"/>
+            <PasswordBox x:Name="PasswordBox" 
+                         Height="40"
+                         FontSize="14"
+                         Padding="10,0"
+                         BorderBrush="#E0E0E0"
+                         BorderThickness="1"
+                         Margin="0,0,0,15"
+                         PasswordChanged="PasswordBox_PasswordChanged"/>
+
+            <!-- Ошибка -->
+            <TextBlock x:Name="ErrorTextBlock"
+                       Foreground="Red"
+                       Margin="0,0,0,15"
+                       TextWrapping="Wrap"
+                       Visibility="Collapsed"/>
+
+            <!-- Кнопка входа (обычная, без шаблона) -->
+            <Button Content="Войти"
+                    Height="45"
+                    FontSize="16"
+                    FontWeight="SemiBold"
+                    Background="#2196F3"
+                    Foreground="White"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Margin="0,0,0,20"
+                    Click="LoginButton_Click"/>
+
+            <!-- Ссылка на регистрацию -->
+            <TextBlock HorizontalAlignment="Center">
+                <Hyperlink Click="RegisterHyperlink_Click">
+                    <Run Text="Нет аккаунта? Зарегистрироваться"/>
+                </Hyperlink>
+            </TextBlock>
+        </StackPanel>
+    </Border>
+</Window>

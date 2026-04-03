@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\FinUchetClient",
+    "\\FinUchetClient\\Services",
+    "\\FinUchetClient\\ViewModels",
+    "\\FinUchetClient\\Views"
+  ],
+  "SelectedNode": "\\FinUchetClient\\Views\\RegisterWindow.xaml.cs",
+  "PreviewInSolutionExplorer": false
+}
