@@ -30,6 +30,8 @@ oauth2_scheme = OAuth2PasswordBearer(tokenUrl="token")
 class UserCreate(BaseModel):
     username: str
     password: str
+    security_question: Optional[str] = "Какую кличку у вас было в детстве?"
+    security_answer: Optional[str] = None
 
 class TransactionCreate(BaseModel):
     amount: float
@@ -60,21 +62,56 @@ def get_current_user(token: str = Depends(oauth2_scheme), db: Session = Depends(
     return user
 
 # --- Эндпоинты ---
+
+@app.get("/security-question")
+def get_security_question(username: str, db: Session = Depends(database.get_db)):
+    user = db.query(models.User).filter(models.User.username == username).first()
+    if not user:
+        raise HTTPException(status_code=404, detail="User not found")
+    return {"question": user.security_question}
+
 @app.post("/register")
 def register(user: UserCreate, db: Session = Depends(database.get_db)):
-    # Проверяем, существует ли пользователь
     db_user = db.query(models.User).filter(models.User.username == user.username).first()
     if db_user:
         raise HTTPException(status_code=400, detail="Username already registered")
-    
-    # Создаем нового пользователя
     hashed_pw = auth.get_password_hash(user.password)
-    db_user = models.User(username=user.username, hashed_password=hashed_pw)
+    
+    # Хэшируем ответ на вопрос
+    hashed_answer = auth.get_password_hash(user.security_answer) if user.security_answer else ""
+    
+    db_user = models.User(
+        username=user.username, 
+        hashed_password=hashed_pw,
+        security_question=user.security_question,
+        security_answer=hashed_answer
+    )
     db.add(db_user)
     db.commit()
     db.refresh(db_user)
-    
     return {"msg": "User created"}
+
+
+class ResetPasswordRequest(BaseModel):
+    username: str
+    security_answer: str
+    new_password: str
+
+@app.post("/reset-password")
+def reset_password(request: ResetPasswordRequest, db: Session = Depends(database.get_db)):
+    user = db.query(models.User).filter(models.User.username == request.username).first()
+    if not user:
+        raise HTTPException(status_code=404, detail="User not found")
+    
+    # Проверяем ответ на вопрос
+    if not auth.verify_password(request.security_answer, user.security_answer):
+        raise HTTPException(status_code=401, detail="Incorrect security answer")
+    
+    # Устанавливаем новый пароль
+    user.hashed_password = auth.get_password_hash(request.new_password)
+    db.commit()
+    
+    return {"msg": "Password reset successfully"}
 
 @app.post("/token")
 def login(form_data: OAuth2PasswordRequestForm = Depends(), db: Session = Depends(database.get_db)):

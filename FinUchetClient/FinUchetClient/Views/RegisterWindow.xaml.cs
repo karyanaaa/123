@@ -17,24 +17,24 @@ namespace FinUchetClient.Views
             _authService = new AuthService(_apiService);
         }
 
-        // Добавляем отсутствующие обработчики
         private void PasswordBox_PasswordChanged(object sender, RoutedEventArgs e)
         {
-            // Этот метод нужен для события PasswordChanged
-            // Можно оставить пустым или добавить логику
+            // Метод нужен для события
         }
 
         private void ConfirmPasswordBox_PasswordChanged(object sender, RoutedEventArgs e)
         {
-            // Этот метод нужен для события PasswordChanged
-            // Можно оставить пустым или добавить логику
+            // Метод нужен для события
         }
 
         private async void RegisterButton_Click(object sender, RoutedEventArgs e)
         {
-            string username = UsernameBox.Text;
+            string username = UsernameBox.Text.Trim();
+            string email = EmailBox.Text.Trim();
             string password = PasswordBox.Password;
             string confirmPassword = ConfirmPasswordBox.Password;
+            string securityQuestion = (SecurityQuestionBox.SelectedItem as ComboBoxItem)?.Content.ToString() ?? "";
+            string securityAnswer = SecurityAnswerBox.Text.Trim();
 
             // Очищаем предыдущие ошибки
             ErrorText.Visibility = Visibility.Collapsed;
@@ -70,22 +70,33 @@ namespace FinUchetClient.Views
                 return;
             }
 
+            if (string.IsNullOrWhiteSpace(securityQuestion))
+            {
+                ShowError("Выберите контрольный вопрос");
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(securityAnswer))
+            {
+                ShowError("Введите ответ на контрольный вопрос");
+                return;
+            }
+
             try
             {
                 var button = sender as Button;
                 button.IsEnabled = false;
                 button.Content = "Регистрация...";
 
-                var success = await _apiService.RegisterAsync(username, password);
+                // Используем метод с 5 параметрами
+                var success = await _apiService.RegisterAsync(username, password, securityQuestion, securityAnswer, email);
 
                 if (success)
                 {
                     MessageBox.Show("Регистрация успешна! Теперь войдите в систему.",
                         "Успех", MessageBoxButton.OK, MessageBoxImage.Information);
 
-                    var loginWindow = new LoginWindow(_authService, _apiService);
-                    loginWindow.Show();
-                    this.Close();
+                    this.Close(); // Просто закрываем, окно входа покажется само
                 }
                 else
                 {
@@ -111,9 +122,7 @@ namespace FinUchetClient.Views
 
         private void CloseButton_Click(object sender, RoutedEventArgs e)
         {
-            var loginWindow = new LoginWindow(_authService, _apiService);
-            loginWindow.Show();
-            this.Close();
+            this.Close(); // Просто закрываем, окно входа покажется через Closed событие
         }
     }
 }

@@ -42,11 +42,11 @@ namespace FinUchetClient.Services
             }
         }
 
-        public async Task<bool> RegisterAsync(string username, string password)
+        public async Task<bool> RegisterAsync(string username, string password, string securityQuestion, string securityAnswer, string email = "")
         {
             try
             {
-                return await _apiService.RegisterAsync(username, password);
+                return await _apiService.RegisterAsync(username, password, securityQuestion, securityAnswer, email);
             }
             catch
             {

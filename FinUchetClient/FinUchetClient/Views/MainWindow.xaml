@@ -55,7 +55,7 @@
                         FontSize="14"
                         HorizontalAlignment="Left"
                         Padding="12,10"
-                        Click="ShowTransactions_Click"/>
+                        Click="ShowTransactions_Click" Width="118"/>
 
                 <Button Content="📁 Категории" 
                         Margin="15,5"
@@ -64,7 +64,7 @@
                         FontSize="14"
                         HorizontalAlignment="Left"
                         Padding="12,10"
-                        Click="ShowCategories_Click"/>
+                        Click="ShowCategories_Click" Width="118"/>
 
                 <Button Content="📈 Статистика" 
                         Margin="15,5"
@@ -74,7 +74,14 @@
                         HorizontalAlignment="Left"
                         Padding="12,10"
                         Click="ShowStatistics_Click"/>
-
+                <Button Content="📚 Полезное" 
+        Margin="15,5"
+        Background="Transparent"
+        Foreground="White"
+        FontSize="14"
+        HorizontalAlignment="Left"
+        Padding="12,10"
+        Click="ShowUseful_Click" Width="118"/>
                 <Separator Background="#3A546D" Margin="15,20,15,10" Height="1"/>
 
                 <!-- Кнопка выхода -->

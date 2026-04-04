@@ -18,7 +18,7 @@ namespace FinUchetClient.Views
         {
             InitializeComponent();
             _apiService = new ApiService();
-            _ = LoadData(); // Запускаем асинхронно без ожидания
+            _ = LoadData();
         }
 
         private async Task LoadData()
@@ -31,12 +31,22 @@ namespace FinUchetClient.Views
 
                 _allCategories = await _apiService.GetCategoriesAsync();
 
-                // Преобразуем для отображения в DataGrid
+                // Подсчет категорий для статистики
+                if (_allCategories != null)
+                {
+                    int incomeCount = _allCategories.Count(c => c.Type == "income");
+                    int expenseCount = _allCategories.Count(c => c.Type == "expense");
+
+                    IncomeCategoriesCount.Text = incomeCount.ToString();
+                    ExpenseCategoriesCount.Text = expenseCount.ToString();
+                }
+
+                // Преобразуем для отображения
                 var displayList = _allCategories?.Select(c => new
                 {
                     c.Id,
                     c.Name,
-                    Тип = c.Type == "income" ? "Доход" : "Расход"
+                    Тип = c.Type == "income" ? "💰 Доход" : "💸 Расход"
                 }).ToList();
 
                 CategoriesGrid.ItemsSource = displayList;
@@ -57,10 +67,13 @@ namespace FinUchetClient.Views
                     return;
                 }
 
+                string selectedType = ((ComboBoxItem)NewCategoryType.SelectedItem).Content.ToString();
+                string categoryType = selectedType.Contains("Доход") ? "income" : "expense";
+
                 var category = new CategoryModel
                 {
                     Name = NewCategoryName.Text,
-                    Type = ((ComboBoxItem)NewCategoryType.SelectedItem).Content.ToString() == "Доход" ? "income" : "expense"
+                    Type = categoryType
                 };
 
                 var success = await _apiService.AddCategoryAsync(category);
@@ -137,6 +150,7 @@ namespace FinUchetClient.Views
         private async void Refresh_Click(object sender, RoutedEventArgs e)
         {
             await LoadData();
+            MessageBox.Show("Список категорий обновлен!", "Обновление", MessageBoxButton.OK, MessageBoxImage.Information);
         }
     }
 }

@@ -67,7 +67,6 @@ namespace FinUchetClient.Views
             TotalExpenseText.Text = $"{expense:N2} ₽";
             BalanceText.Text = $"{balance:N2} ₽";
 
-            // Если нет данных, показываем сообщение
             if (filtered.Count == 0)
             {
                 MessageBox.Show("Нет данных за выбранный период. Добавьте транзакции на вкладке 'Операции'");
@@ -87,7 +86,6 @@ namespace FinUchetClient.Views
 
             if (expenseTransactions.Count == 0)
             {
-                // Показываем сообщение, что нет данных
                 var emptySeries = new SeriesCollection
                 {
                     new PieSeries
@@ -117,13 +115,13 @@ namespace FinUchetClient.Views
             var series = new SeriesCollection();
             var colors = new List<Color>
             {
-                Color.FromRgb(255, 99, 132), // розовый
-                Color.FromRgb(54, 162, 235), // синий
-                Color.FromRgb(255, 206, 86), // желтый
-                Color.FromRgb(75, 192, 192), // бирюзовый
-                Color.FromRgb(153, 102, 255), // фиолетовый
-                Color.FromRgb(255, 159, 64), // оранжевый
-                Color.FromRgb(199, 199, 199), // серый
+                Color.FromRgb(255, 99, 132),
+                Color.FromRgb(54, 162, 235),
+                Color.FromRgb(255, 206, 86),
+                Color.FromRgb(75, 192, 192),
+                Color.FromRgb(153, 102, 255),
+                Color.FromRgb(255, 159, 64),
+                Color.FromRgb(199, 199, 199),
                 Color.FromRgb(83, 102, 255),
                 Color.FromRgb(255, 99, 255)
             };
@@ -156,12 +154,11 @@ namespace FinUchetClient.Views
             var start = StartDatePicker.SelectedDate ?? DateTime.MinValue;
             var end = EndDatePicker.SelectedDate ?? DateTime.MaxValue;
 
-            // Получаем все месяцы в диапазоне (максимум 12 месяцев для наглядности)
+            // Получаем все месяцы в диапазоне
             var months = new List<DateTime>();
             var currentMonth = new DateTime(start.Year, start.Month, 1);
             var endMonth = new DateTime(end.Year, end.Month, 1);
 
-            // Ограничиваем количество месяцев для читаемости
             while (currentMonth <= endMonth && months.Count < 12)
             {
                 months.Add(currentMonth);
@@ -173,7 +170,7 @@ namespace FinUchetClient.Views
                 months.Add(DateTime.Now);
             }
 
-            // Создаем метки месяцев в формате "Мар 2026"
+            // Создаем метки месяцев
             var monthLabels = months.Select(m => m.ToString("MMM yyyy")).ToList();
 
             // Рассчитываем доходы и расходы по месяцам
@@ -197,29 +194,37 @@ namespace FinUchetClient.Views
                 expenseValues.Add(monthlyExpense);
             }
 
-            // Если нет данных, показываем пустой график
-            if (incomeValues.Sum() == 0 && expenseValues.Sum() == 0)
-            {
-                IncomeSeries.Values = new ChartValues<double> { 0 };
-                ExpenseSeries.Values = new ChartValues<double> { 0 };
-            }
-            else
-            {
-                IncomeSeries.Values = incomeValues;
-                ExpenseSeries.Values = expenseValues;
-            }
+            // Очищаем и пересоздаем серии
+            IncomeExpenseChart.Series.Clear();
 
-            // Настраиваем внешний вид серий
-            IncomeSeries.Fill = System.Windows.Media.Brushes.Transparent;
-            ExpenseSeries.Fill = System.Windows.Media.Brushes.Transparent;
-            IncomeSeries.Stroke = new System.Windows.Media.SolidColorBrush(Color.FromRgb(46, 204, 113));
-            ExpenseSeries.Stroke = new System.Windows.Media.SolidColorBrush(Color.FromRgb(231, 76, 60));
-            IncomeSeries.StrokeThickness = 3;
-            ExpenseSeries.StrokeThickness = 3;
-            IncomeSeries.PointGeometry = DefaultGeometries.Circle;
-            ExpenseSeries.PointGeometry = DefaultGeometries.Circle;
-            IncomeSeries.PointGeometrySize = 8;
-            ExpenseSeries.PointGeometrySize = 8;
+            var incomeSeries = new LineSeries
+            {
+                Title = "💰 Доходы",
+                Values = incomeValues,
+                Stroke = new SolidColorBrush(Color.FromRgb(46, 204, 113)),
+                StrokeThickness = 3,
+                Fill = Brushes.Transparent,
+                PointGeometry = DefaultGeometries.Circle,
+                PointGeometrySize = 8,
+                PointForeground = new SolidColorBrush(Color.FromRgb(46, 204, 113)),
+                LineSmoothness = 0.5
+            };
+
+            var expenseSeries = new LineSeries
+            {
+                Title = "💸 Расходы",
+                Values = expenseValues,
+                Stroke = new SolidColorBrush(Color.FromRgb(231, 76, 60)),
+                StrokeThickness = 3,
+                Fill = Brushes.Transparent,
+                PointGeometry = DefaultGeometries.Circle,
+                PointGeometrySize = 8,
+                PointForeground = new SolidColorBrush(Color.FromRgb(231, 76, 60)),
+                LineSmoothness = 0.5
+            };
+
+            IncomeExpenseChart.Series.Add(incomeSeries);
+            IncomeExpenseChart.Series.Add(expenseSeries);
 
             // Настраиваем оси X
             IncomeExpenseChart.AxisX.Clear();
@@ -241,7 +246,7 @@ namespace FinUchetClient.Views
                 FontSize = 12
             });
 
-            // Добавляем легенду сверху
+            // Легенда
             IncomeExpenseChart.LegendLocation = LegendLocation.Top;
         }
 

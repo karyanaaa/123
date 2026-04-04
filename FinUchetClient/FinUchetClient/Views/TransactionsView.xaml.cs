@@ -19,6 +19,10 @@ namespace FinUchetClient.Views
         {
             InitializeComponent();
             _apiService = new ApiService();
+
+            // Устанавливаем сегодняшнюю дату в DatePicker
+            NewDatePicker.SelectedDate = DateTime.Now;
+
             _ = LoadData();
         }
 
@@ -26,7 +30,6 @@ namespace FinUchetClient.Views
         {
             try
             {
-                // Получаем токен из App
                 var token = ((App)Application.Current).Token;
                 if (!string.IsNullOrEmpty(token))
                 {
@@ -74,11 +77,31 @@ namespace FinUchetClient.Views
             // Фильтр по типу
             if (TypeFilterBox.SelectedItem is ComboBoxItem item && item.Content.ToString() != "Все")
             {
-                string typeDisplay = item.Content.ToString();
-                filtered = filtered.Where(t => t.TypeDisplay == typeDisplay);
+                string filterText = item.Content.ToString();
+                if (filterText.Contains("Доход"))
+                    filtered = filtered.Where(t => t.Type == "income");
+                else if (filterText.Contains("Расход"))
+                    filtered = filtered.Where(t => t.Type == "expense");
             }
 
-            TransactionsGrid.ItemsSource = filtered.OrderByDescending(t => t.Date).ToList();
+            var filteredList = filtered.OrderByDescending(t => t.Date).ToList();
+
+            // Создаем отображаемый список
+            var displayList = filteredList.Select(t => new
+            {
+                t.Id,
+                t.Date,
+                t.Description,
+                t.CategoryName,
+                TypeDisplay = t.Type == "income" ? "💰 Доход" : "💸 Расход",
+                AmountDisplay = t.Type == "income" ? $"+{t.Amount:F2} ₽" : $"-{t.Amount:F2} ₽",
+                t.Amount
+            }).ToList();
+
+            TransactionsGrid.ItemsSource = displayList;
+
+            // Обновляем счетчик
+            CountTextBlock.Text = $"📊 Всего операций: {filteredList.Count}";
         }
 
         private async void AddTransaction_Click(object sender, RoutedEventArgs e)
@@ -87,8 +110,6 @@ namespace FinUchetClient.Views
             {
                 // Проверяем токен
                 var token = ((App)Application.Current).Token;
-                System.Diagnostics.Debug.WriteLine($"Token from App: {token}");
-
                 if (string.IsNullOrEmpty(token))
                 {
                     MessageBox.Show("Ошибка: вы не авторизованы. Пожалуйста, войдите заново.");
@@ -117,22 +138,25 @@ namespace FinUchetClient.Views
                     return;
                 }
 
-                System.Diagnostics.Debug.WriteLine($"Adding transaction: Amount={amount}, Category={selectedCategory.Name}, Type={((ComboBoxItem)NewTypeBox.SelectedItem).Content}");
+                // Получаем выбранную дату
+                DateTime selectedDate = NewDatePicker.SelectedDate ?? DateTime.Now;
+
+                // Определяем тип
+                string selectedType = ((ComboBoxItem)NewTypeBox.SelectedItem).Content.ToString();
+                string transactionType = selectedType.Contains("Доход") ? "income" : "expense";
 
                 // Создаем транзакцию
                 var transaction = new TransactionModel
                 {
                     Amount = amount,
                     Description = NewDescriptionBox.Text,
-                    Type = ((ComboBoxItem)NewTypeBox.SelectedItem).Content.ToString() == "Доход" ? "income" : "expense",
+                    Type = transactionType,
                     CategoryId = selectedCategory.Id,
                     CategoryName = selectedCategory.Name,
-                    Date = DateTime.Now
+                    Date = selectedDate
                 };
 
                 var success = await _apiService.AddTransactionAsync(transaction);
-                System.Diagnostics.Debug.WriteLine($"AddTransaction result: {success}");
-
                 if (success)
                 {
                     await LoadData();
@@ -140,6 +164,7 @@ namespace FinUchetClient.Views
 
                     NewAmountBox.Text = "0";
                     NewDescriptionBox.Text = "";
+                    NewDatePicker.SelectedDate = DateTime.Now;
                 }
                 else
                 {
@@ -148,7 +173,6 @@ namespace FinUchetClient.Views
             }
             catch (Exception ex)
             {
-                System.Diagnostics.Debug.WriteLine($"Exception: {ex.Message}");
                 MessageBox.Show($"Ошибка: {ex.Message}");
             }
         }
@@ -191,6 +215,17 @@ namespace FinUchetClient.Views
             UpdateGrid();
         }
 
-        private async void Refresh_Click(object sender, RoutedEventArgs e) => await LoadData();
+        private async void Refresh_Click(object sender, RoutedEventArgs e)
+        {
+            // Очищаем фильтры и обновляем данные
+            SearchBox.Text = "";
+            DateFromPicker.SelectedDate = null;
+            DateToPicker.SelectedDate = null;
+            TypeFilterBox.SelectedIndex = 0;
+
+            await LoadData();
+
+            MessageBox.Show("Данные успешно обновлены!", "Обновление", MessageBoxButton.OK, MessageBoxImage.Information);
+        }
     }
 }

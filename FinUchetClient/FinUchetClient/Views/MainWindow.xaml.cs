@@ -56,6 +56,12 @@ namespace FinUchetClient.Views
             await _statisticsVM.LoadStatisticsAsync();
         }
 
+        private void ShowUseful_Click(object sender, RoutedEventArgs e)
+        {
+            var view = new UsefulView();  // Без параметров
+            MainContentArea.Content = view;
+        }
+
         private void LogoutButton_Click(object sender, RoutedEventArgs e)
         {
             var result = MessageBox.Show("Вы действительно хотите выйти?",
@@ -70,5 +76,6 @@ namespace FinUchetClient.Views
                 this.Close();
             }
         }
+
     }
 }

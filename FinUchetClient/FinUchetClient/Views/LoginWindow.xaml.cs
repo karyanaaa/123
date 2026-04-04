@@ -8,6 +8,11 @@ namespace FinUchetClient.Views
     {
         private readonly ApiService _apiService;
         private readonly AuthService _authService;
+        private RegisterWindow _registerWindow;
+        private ForgotPasswordWindow _forgotWindow;
+
+        public string Username { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
 
         public LoginWindow(AuthService authService, ApiService apiService)
         {
@@ -18,12 +23,12 @@ namespace FinUchetClient.Views
 
         private void UsernameTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            // Логин меняется
+            Username = ((TextBox)sender).Text;
         }
 
         private void PasswordBox_PasswordChanged(object sender, RoutedEventArgs e)
         {
-            // Пароль меняется
+            Password = ((PasswordBox)sender).Password;
         }
 
         private void ShowError(string message)
@@ -35,6 +40,11 @@ namespace FinUchetClient.Views
         private void HideError()
         {
             ErrorTextBlock.Visibility = Visibility.Collapsed;
+        }
+
+        private void CloseButton_Click(object sender, RoutedEventArgs e)
+        {
+            Application.Current.Shutdown();
         }
 
         private async void LoginButton_Click(object sender, RoutedEventArgs e)
@@ -53,14 +63,10 @@ namespace FinUchetClient.Views
             try
             {
                 var token = await _apiService.LoginAsync(username, password);
-                System.Diagnostics.Debug.WriteLine($"Login response token: {(token != null ? "получен" : "null")}");
 
                 if (!string.IsNullOrEmpty(token))
                 {
-                    // Сохраняем токен в приложении
                     ((App)Application.Current).Token = token;
-                    System.Diagnostics.Debug.WriteLine($"Token saved to App: {((App)Application.Current).Token?.Substring(0, 20)}...");
-
                     _apiService.SetToken(token);
                     await _authService.LoginAsync(username, password);
 
@@ -73,17 +79,32 @@ namespace FinUchetClient.Views
                     ShowError("Неверный логин или пароль");
                 }
             }
-            catch (Exception ex)
+            catch (System.Exception ex)
             {
-                System.Diagnostics.Debug.WriteLine($"Login error: {ex.Message}");
                 ShowError($"Ошибка подключения к серверу: {ex.Message}");
             }
         }
 
         private void RegisterHyperlink_Click(object sender, RoutedEventArgs e)
         {
-            var registerWindow = new RegisterWindow();
-            registerWindow.ShowDialog();
+            if (_registerWindow == null || !_registerWindow.IsVisible)
+            {
+                _registerWindow = new RegisterWindow();
+                _registerWindow.Closed += (s, args) => { this.Show(); _registerWindow = null; };
+            }
+            this.Hide();
+            _registerWindow.Show();
+        }
+
+        private void ForgotPasswordButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (_forgotWindow == null || !_forgotWindow.IsVisible)
+            {
+                _forgotWindow = new ForgotPasswordWindow();
+                _forgotWindow.Closed += (s, args) => { this.Show(); _forgotWindow = null; };
+            }
+            this.Hide();
+            _forgotWindow.Show();
         }
     }
 }

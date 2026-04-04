@@ -27,6 +27,42 @@ namespace FinUchetClient.Services
                 new MediaTypeWithQualityHeaderValue("application/json"));
         }
 
+        public async Task<string> GetSecurityQuestionAsync(string username)
+        {
+            try
+            {
+                var response = await _client.GetAsync($"{_baseUrl}/security-question?username={username}");
+                if (response.IsSuccessStatusCode)
+                {
+                    var json = await response.Content.ReadAsStringAsync();
+                    var result = JsonConvert.DeserializeObject<Dictionary<string, string>>(json);
+                    return result?["question"] ?? "";
+                }
+                return "";
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"GetSecurityQuestion error: {ex.Message}");
+                return "";
+            }
+        }
+
+        public async Task<bool> ResetPasswordAsync(string username, string securityAnswer, string newPassword)
+        {
+            try
+            {
+                var data = new { username, security_answer = securityAnswer, new_password = newPassword };
+                var json = JsonConvert.SerializeObject(data);
+                var content = new StringContent(json, Encoding.UTF8, "application/json");
+                var response = await _client.PostAsync($"{_baseUrl}/reset-password", content);
+                return response.IsSuccessStatusCode;
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"ResetPassword error: {ex.Message}");
+                return false;
+            }
+        }
         public void SetToken(string token)
         {
             _token = token;
@@ -35,11 +71,18 @@ namespace FinUchetClient.Services
             System.Diagnostics.Debug.WriteLine($"Token set in ApiService: {(token != null ? token.Substring(0, 20) + "..." : "null")}");
         }
 
-        public async Task<bool> RegisterAsync(string username, string password)
+        public async Task<bool> RegisterAsync(string username, string password, string securityQuestion, string securityAnswer, string email = "")
         {
             try
             {
-                var data = new { username, password };
+                var data = new
+                {
+                    username,
+                    password,
+                    security_question = securityQuestion,
+                    security_answer = securityAnswer,
+                    email
+                };
                 var json = JsonConvert.SerializeObject(data);
                 var content = new StringContent(json, Encoding.UTF8, "application/json");
 
@@ -60,6 +103,8 @@ namespace FinUchetClient.Services
                 return false;
             }
         }
+
+
 
         public async Task<string?> LoginAsync(string username, string password)
         {

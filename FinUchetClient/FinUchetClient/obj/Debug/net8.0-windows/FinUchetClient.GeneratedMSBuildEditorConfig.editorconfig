@@ -101,6 +101,14 @@ build_metadata.AdditionalFiles.FullPath = C:\Users\karin\OneDrive\Desktop\кур
 build_metadata.AdditionalFiles.Identity = C:\Users\karin\OneDrive\Desktop\курсовая\FinUchetClient\FinUchetClient\Views\CategoriesView.xaml
 build_metadata.AdditionalFiles.XamlRuntime = Wpf
 
+[C:/Users/karin/OneDrive/Desktop/курсовая/FinUchetClient/FinUchetClient/Views/ForgotPasswordWindow.xaml]
+build_metadata.AdditionalFiles.SourceItemGroup = Page
+build_metadata.AdditionalFiles.Link = 
+build_metadata.AdditionalFiles.TargetPath = 
+build_metadata.AdditionalFiles.FullPath = C:\Users\karin\OneDrive\Desktop\курсовая\FinUchetClient\FinUchetClient\Views\ForgotPasswordWindow.xaml
+build_metadata.AdditionalFiles.Identity = C:\Users\karin\OneDrive\Desktop\курсовая\FinUchetClient\FinUchetClient\Views\ForgotPasswordWindow.xaml
+build_metadata.AdditionalFiles.XamlRuntime = Wpf
+
 [C:/Users/karin/OneDrive/Desktop/курсовая/FinUchetClient/FinUchetClient/Views/LoginWindow.xaml]
 build_metadata.AdditionalFiles.SourceItemGroup = Page
 build_metadata.AdditionalFiles.Link = 
@@ -139,6 +147,14 @@ build_metadata.AdditionalFiles.Link =
 build_metadata.AdditionalFiles.TargetPath = 
 build_metadata.AdditionalFiles.FullPath = C:\Users\karin\OneDrive\Desktop\курсовая\FinUchetClient\FinUchetClient\Views\TransactionsView.xaml
 build_metadata.AdditionalFiles.Identity = C:\Users\karin\OneDrive\Desktop\курсовая\FinUchetClient\FinUchetClient\Views\TransactionsView.xaml
+build_metadata.AdditionalFiles.XamlRuntime = Wpf
+
+[C:/Users/karin/OneDrive/Desktop/курсовая/FinUchetClient/FinUchetClient/Views/UsefulView.xaml]
+build_metadata.AdditionalFiles.SourceItemGroup = Page
+build_metadata.AdditionalFiles.Link = 
+build_metadata.AdditionalFiles.TargetPath = 
+build_metadata.AdditionalFiles.FullPath = C:\Users\karin\OneDrive\Desktop\курсовая\FinUchetClient\FinUchetClient\Views\UsefulView.xaml
+build_metadata.AdditionalFiles.Identity = C:\Users\karin\OneDrive\Desktop\курсовая\FinUchetClient\FinUchetClient\Views\UsefulView.xaml
 build_metadata.AdditionalFiles.XamlRuntime = Wpf
 
 [C:/Users/karin/OneDrive/Desktop/курсовая/FinUchetClient/FinUchetClient/App.xaml]
